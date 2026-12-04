@@ -31,6 +31,72 @@ body {
   padding-top: 65px;
   z-index: -1;
 }
+
+#simple-cookie-consent {
+
+  position: fixed;
+    bottom: 0;
+  resize: vertical;
+  overflow: auto;
+  z-index: 1000;
+  /* background: rgba(0, 0, 0, 0.7); */
+}
+#simple-cookie-consent .cookie-consent-container {
+  position: fixed;
+
+  left: 0px;
+  right: 0px;
+  bottom: -50px;
+      
+  margin: -100px auto 0;
+  background: #fff;
+  padding: 10px;
+  padding-bottom: 60px;
+  max-width: 100%;
+      background-color: black;
+      color: white;
+        animation: smooth-appear 0.5s ease forwards;
+}
+#simple-cookie-consent .cookie-consent-selection {
+  text-align: right;
+}
+#simple-cookie-consent button {
+  border: none;
+  padding: 10px 20px;
+  margin: 10px 0 0 10px;
+  background: none;
+  font-size: 1.1em;
+}
+#simple-cookie-consent button.cookie-consent-allow {
+  background-color: #04aa6d;
+  color: #fff;
+}
+#simple-cookie-consent button.cookie-consent-allow:focus,
+#simple-cookie-consent button.cookie-consent-allow:hover {
+  background-color: #059862;
+  cursor: pointer;
+}
+#simple-cookie-consent button.cookie-consent-deny {
+  padding: 5px 0;
+  font-size: 0.9em;
+  opacity: 0.8;
+  color: white;
+}
+#simple-cookie-consent button.cookie-consent-deny:focus,
+button.cookie-consent-deny:hover {
+  opacity: 1;
+  cursor: pointer;
+}
+#simple-cookie-consent hr {
+  margin: 15px 0;
+}
+
+@keyframes smooth-appear {
+  to{
+    bottom: 20px;
+    opacity:1;
+  }
+}
     </style>
 
 
@@ -39,7 +105,17 @@ body {
 
 
 <body>
-
+<div id="simple-cookie-consent">
+  <div class="cookie-consent-container">
+    <div class="cookie-consent-notice">
+      <p>By continuing to browse or by clicking accept, you agree to our site's <a href="#">Privacy policy</a>.</p>
+    </div>
+    <div class="cookie-consent-selection">
+      <button value="false" class="cookie-consent-deny" onclick="myFunction()">Privacy Policy</button>
+      <button value="true" class="cookie-consent-allow" onclick="myFunction()">Accept</button>
+    </div>
+  </div>
+</div>
 <!--Navigation-->
     <nav>
 
@@ -65,11 +141,11 @@ body {
         </button></a>
         
         <a href="page6.html"><button class="navbtn navbtn6">
-        Page6
+        2013
         </button></a>
         
         <a href="page7.html"><button class="navbtn navbtn7">
-        Page7
+        2018
         </button></a>
 
         <a href="page8.html"><button class="navbtn navbtn7">
@@ -97,11 +173,13 @@ body {
 
             <article>
 
-                <h1>Page 5</h1>
+                <h1>California Online Privacy Protection Act of 2003 (CalOPPA)</h1>
 
                 <p>
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
                 </p>
+
+
                 </article>
                 </section>
                 </div>
@@ -110,7 +188,7 @@ body {
 <footer>
 <div class="credits">
                     <p>
-                        Sources
+                  <a href="sources.html">Sources</a>
                     </p>
                 </div>
 
@@ -118,5 +196,18 @@ body {
              </section>
 
         </footer>
+
+<script>
+function myFunction() {
+  var x = document.getElementById("simple-cookie-consent");
+  if (x.style.display === "none") {
+    x.style.display = "block";
+  } else {
+    x.style.display = "none";
+  }
+}
+</script>
+
+
 </body>
 </html>
