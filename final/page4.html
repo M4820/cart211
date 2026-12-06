@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Timeline</title>
 
     <link rel="Stylesheet" href="nav.css">
     <style>
@@ -18,11 +18,10 @@
 
 body {
         margin: 0px;
-        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
 .navbtn4 {
-    background-color: rgb(47, 3, 4);
+    background-color: rgb(47, 3, 32);
 }
 
 .sidenav {
@@ -31,18 +30,31 @@ body {
   position: fixed;
   top: 0px;
   left: 0;
-  background-color: #164187;
+  background-color: #c2ccdb;
   overflow-x: hidden;
   padding-top: 65px;
-  z-index: -1;
+  z-index: 1;
+    color: #ffffff;
+    font-size: 1rem;
+border-right: 0.3rem solid #000000;
+
 }
 
+.sidenav p{
+  padding: 5px;
+  color: black;
+    display: block;
+}
 .sidenav a {
   padding: 6px 8px 6px 16px;
   text-decoration: none;
-  font-size: 25px;
-  color: #ffffff;
+  color: #000000;
   display: block;
+}
+
+hr {
+    color: #ffffff;
+    height: 3px;
 }
 
 .columntext {
@@ -105,23 +117,21 @@ text-align: center;}
     <div id="wrapper">
 
         <div class="sidenav">
-  <a href="#">1</a>
+  <p style="text-indent:70px;"><strong>Sources</strong></p>
   <hr>
-  <a href="#">2</a>
+  <a href="https://ca.practicallaw.thomsonreuters.com/1-502-2553?transitionType=Default&contextData=(sc.Default)&firstPage=true">• Thomson Reuters</a>
   <hr>
-  <a href="#">3</a>
-  <hr>
-  <a href="#">4</a>
+  <a href="https://www.ftc.gov/business-guidance/resources/complying-coppa-frequently-asked-questions">• Federal Trade Commission</a>
   <hr>
 </div>
             <section>
 
             <article>
-
+                <img src="assets/computer.gif" style="  display: block; margin: auto;"><img>
                 <h1>Children's Online Privacy Protection Act of 1998 (COPPA)</h1>
 
                 <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                    COPPA is a U.S law that took effect in April 2000. It  regulates the online collection of personal information from children under the age of 13. It applies to commercial websites and online services that are either directed to children under 13 and collect their personal information or have knowledge that they are collecting personal information from children under 13.
                 </p>
                 <hr>
                 <div class="columntext">
@@ -138,7 +148,7 @@ text-align: center;}
 <footer>
 <div class="credits">
                     <p>
-                         <a href="index.html">Index</a> | <a href="sources.html">Sources</a>
+                  <a href="sources.html">Sources</a>
                     </p>
                 </div>
 

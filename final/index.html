@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Timeline</title>
 
     <link rel="Stylesheet" href="nav.css">
     <style>
@@ -29,6 +29,46 @@ body {
     margin: 0px;
     color: white;
     font-size: 1rem;
+     overflow: hidden;
+}
+
+footer {
+
+    bottom:-50px;
+}
+
+@keyframes smooth-appear {
+  to{
+    bottom: 0px;
+    opacity:1;
+  }
+}
+
+nav{
+top:-50px;
+}
+
+@keyframes smooth-appear2 {
+  to{
+    top: 0px;
+    opacity:1;
+  }
+}
+
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fadeInUp {
+    animation: fadeInUp 1s ease-out forwards;
 }
     </style>
 
@@ -38,7 +78,7 @@ body {
 <body>
 
 <!--Navigation-->
-    <nav>
+    <nav style="animation: smooth-appear2 1.2s ease forwards;">
 
     <div class="navbtns">
         <a href="page1.html"><button class="navbtn navbtn1">
@@ -85,7 +125,7 @@ body {
 
             <section>
 
-            <article>
+            <article class="demo-text fadeInUp">
 
                 <h1>Internet Privacy Timeline</h1>
 
@@ -98,10 +138,10 @@ body {
 
 <section>
 
-<footer>
+<footer style="animation: smooth-appear 1.2s ease forwards;">
 <div class="credits">
                     <p>
-                         <a href="index.html">Index</a> | <a href="sources.html">Sources</a>
+                        <a href="sources.html">Sources</a>
                     </p>
                 </div>
 
