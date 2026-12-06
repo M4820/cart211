@@ -9,28 +9,40 @@
     <style>
   
 #wrapper {
-    margin: 10px;
+    margin: 10px auto;
     margin-top: 200px;
+
 }
 
 body {
-        margin: 0px;
+        margin: 0px auto;
+}
+
+.wrapper {
+  padding-top: 200px;
+  padding-left: 100px;
+    padding-right: 100px;
+    display: flex;
+}
+
+.container {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 70%;
+    border: 1px solid #000;
+}
+
+.sidebar {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 15%;
+    border: 1px solid red;
 }
 
 .navbtn5 {
     background-color: rgb(47, 3, 32);
 }
-.headertop {
-  height: 100px;
-  width: 100%;
-  position: fixed;
-  top: 0px;
-  left: 0;
-  background-color: #656b74;
-  overflow-x: hidden;
-  padding-top: 65px;
-  z-index: -1;
-}
+
 
 #simple-cookie-consent {
 
@@ -102,6 +114,17 @@ button.cookie-consent-deny:hover {
     opacity:1;
   }
 }
+
+.navbtn9 {
+    background-color: rgb(86, 45, 78);
+          box-shadow: 0px 0px 5px 2px rgb(42, 37, 39);
+}
+
+.navbtn9:hover {
+    color: rgb(255, 255, 255);
+    background-color: rgb(35, 2, 43);
+    box-shadow: 0px 0px 10px 5px rgba(35, 2, 43, 0.638);
+}
     </style>
 
 
@@ -153,11 +176,11 @@ button.cookie-consent-deny:hover {
         2018
         </button></a>
 
-        <a href="page8.html"><button class="navbtn navbtn7">
+        <a href="page8.html"><button class="navbtn navbtn8">
         2020
         </button></a>
 
-        <a href="page9.html"><button class="navbtn navbtn7">
+        <a href="page9.html"><button class="navbtn navbtn9">
         ???
         </button></a>
 
@@ -165,29 +188,14 @@ button.cookie-consent-deny:hover {
 
     </nav>
 
-    <div id="wrapper">
 
-        <div class="headertop">
-  <a href="#">1</a>
-  <a href="#">2</a>
-  <a href="#">3</a>
-  <a href="#">4</a>
+<div class="wrapper">
+  <section class="sidebar">side-left Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ad aliquid dicta facere fuga harum incidunt maiores molestiae necessitatibus nihil, nisi obcaecati odio odit quis quisquam rem reprehenderit totam vel voluptatibus?</section>
+
+  <section class="container">container Lorem ipsum dolor sit amet, consectetur adipisicing elit. Animi debitis deserunt dolore eius enim eum exercitationem explicabo, fuga iusto nam nesciunt nostrum obcaecati odio odit quas rem sapiente suscipit tempora tenetur velit. Accusantium aliquam dignissimos ea eos laboriosam molestiae nemo nobis optio pariatur, rerum tenetur. </section>
+
+  <section class="sidebar">side-right Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab assumenda consectetur dignissimos eos et hic in ipsa ipsum nam officiis perferendis qui, quisquam recusandae, repellendus, repudiandae rerum tempore. Asperiores at atque consectetur cum, deleniti deserunt dolorum error exercitationem fuga harum illum ipsam nisi nostrum omnis placeat provident, quaerat, qui quos sed sequi temporibus velit voluptatum? </section>
 </div>
-
-            <section>
-
-            <article>
-
-                <h1>California Online Privacy Protection Act of 2003 (CalOPPA)</h1>
-
-                <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-                </p>
-
-
-                </article>
-                </section>
-                </div>
 
 <section>
 <footer>

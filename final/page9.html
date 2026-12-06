@@ -9,23 +9,143 @@
     <style>
   
 #wrapper {
-    margin: 10px;
-    margin-top: 100px;
+margin: auto;
+    margin-top: 185px;
+
+      display: grid;
+  place-items: center;
 }
 
 body {
         margin: 0px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-.navbtn9 {
-    background-color: rgb(47, 3, 32);
+
+
+    .captcha-box {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border: 1px solid #ccc;
+      background: #fff;
+      padding: 12px;
+      width: 280px;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      cursor: pointer;
+      user-select: none;
+    }
+    .captcha-box.checked {
+      border-color: #4caf50;
+      background: #eafbea;
+      cursor: default;
+    }
+    .captcha-box input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+    }
+    .captcha-question {
+      display: none;
+      margin-top: 15px;
+      padding: 12px;
+
+      background: #fff;
+      border-radius: 6px;
+      width: 390px;
+      margin-left: 50px;
+      text-wrap: wrap;
+    }
+    .captcha-question input {
+      margin-top: 8px;
+      width: 80%;
+      padding: 6px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+
+  @keyframes squiggly-anim {
+    0% {
+      -webkit-filter: url("#squiggly-0");
+              filter: url("#squiggly-0");
+    }
+    25% {
+      -webkit-filter: url("#squiggly-1");
+              filter: url("#squiggly-1");
+    }
+    50% {
+      -webkit-filter: url("#squiggly-2");
+              filter: url("#squiggly-2");
+    }
+    75% {
+      -webkit-filter: url("#squiggly-3");
+              filter: url("#squiggly-3");
+    }
+    100% {
+      -webkit-filter: url("#squiggly-4");
+              filter: url("#squiggly-4");
+    }
+  }
+
+  #text {
+    animation: squiggly-anim 0.5s linear infinite;
+  }
+
+  .svg-container {
+    width: 0;
+    height: 0;
+    overflow: hidden;
+  }
+
+  .navbtn9 {
+    background-color: rgb(29, 2, 30);
+          box-shadow: 0px 0px 5px 2px rgb(42, 37, 39);
 }
+
+.navbtn9:hover {
+    color: rgb(255, 255, 255);
+    background-color: rgb(35, 2, 43);
+    box-shadow: 0px 0px 10px 5px rgba(35, 2, 43, 0.638);
+}
+</style>
+
+</style>
+
     </style>
 
 </head>
 
 
 <body>
+
+    <span class="svg-container">
+  <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="0" height="0">
+    <defs>
+      <filter id="squiggly-0">
+        <feTurbulence id="turbulence" baseFrequency="0.02" numOctaves="3" result="noise" seed="0" />
+        <feDisplacementMap id="displacement" in="SourceGraphic" in2="noise" scale="6" />
+      </filter>
+      <filter id="squiggly-1">
+        <feTurbulence id="turbulence" baseFrequency="0.02" numOctaves="3" result="noise" seed="1" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="8" />
+      </filter>
+      <filter id="squiggly-2">
+        <feTurbulence id="turbulence" baseFrequency="0.02" numOctaves="3" result="noise" seed="2" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="6" />
+      </filter>
+      <filter id="squiggly-3">
+        <feTurbulence id="turbulence" baseFrequency="0.02" numOctaves="3" result="noise" seed="3" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="8" />
+      </filter>
+      <filter id="squiggly-4">
+        <feTurbulence id="turbulence" baseFrequency="0.02" numOctaves="3" result="noise" seed="4" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="6" />
+      </filter>
+    </defs>
+  </svg>
+</span>
+
 
 <!--Navigation-->
     <nav>
@@ -73,17 +193,23 @@ body {
 
     <div id="wrapper">
 
-            <section>
+  <h2>AI Bot Prevention</h2>
 
-            <article>
 
-                <h1>Page 9</h1>
+<p>To access the contents of this page, you must complete the captcha.</p>
+  <!-- Captcha Box -->
+  <div id="captchaBox" class="captcha-box">
+    <input type="checkbox" disabled />
+    <span>I'm not a robot</span>
+  </div>
 
-                <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-                </p>
-                </article>
-                </section>
+  <!-- Question Popup -->
+  <div id="captchaQuestion" class="captcha-question">
+    <label id="questionText"></label>
+    <input type="text" id="answerInput" placeholder="Enter number here">
+  </div>
+  
+
                 </div>
 
 <section>
@@ -98,5 +224,32 @@ body {
              </section>
 
         </footer>
+<!-- The Numbers -->
+  <script>
+    const numberWords = {
+
+    };
+
+    let currentWord = null;
+
+    captchaBox.addEventListener("click", () => {
+      if (captchaBox.classList.contains("checked")) return;
+
+
+
+      questionText.textContent = "Please type in the following number: 112387120380326479613429863427969130428713247032947013248793427032947019324870349287134209701893247897234702349812346489263479134291630427342801423703427143204327091342707140347120349709234709432089137097320141723489123647781255333087073580935709357029420937509327405835234808";
+      captchaQuestion.style.display = "block";
+
+      captchaQuestion.setAttribute("id", "text");
+      
+      captchaQuestion.setAttribute(" ,animated");
+      
+    });
+
+   
+  </script>
+
+
+
 </body>
 </html>
