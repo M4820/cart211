@@ -4,17 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Timeline</title>
-
+ <link rel="icon" type="image/x-icon" href="assets/paper.png">
     <link rel="Stylesheet" href="nav.css">
     <style>
   
 #wrapper {
-    margin: 10px;
-    margin-top: 100px;
+    margin-left: 100px;
+      margin-right: 100px;
+    margin-top: 30px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+      line-height: 1.7;
+        padding-bottom: 60px;
 }
 
 body {
         margin: 0px;
+        background-color: rgb(20, 20, 20)
+
 }
 
 .navbtn8 {
@@ -30,6 +37,43 @@ body {
     color: rgb(255, 255, 255);
     background-color: rgb(35, 2, 43);
     box-shadow: 0px 0px 10px 5px rgba(35, 2, 43, 0.638);
+}
+
+.headertop {
+  height: 500px;
+  width: 100%;
+  position: relative;
+  top: 0px;
+  left: 0;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(assets/pexels-tara-winstead-8386440.jpg);
+  background-position: center;
+    background-size: cover;
+     background-repeat: no-repeat;
+  overflow-x: hidden;
+  padding-top: 65px;
+  z-index: -1;
+  display: block;
+}
+
+.hero-text {
+        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: left;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  font-size: 1.3rem;
+  transform: translate(-95%, -70%);
+  color: rgb(255, 255, 255);
+}
+
+a {
+    text-decoration: none;
+    color: rgb(105, 188, 255);
+}
+
+hr {
+    border-color:rgb(218, 218, 218);
+
 }
     </style>
 
@@ -82,17 +126,38 @@ body {
 
     </nav>
 
+<div class="headertop">
+
+</div>
+            <section>
+
+            <article>
+ <div class="hero-text">
+    
+                <h1>A Regulatory Framework for AI: Recommendations for PIPEDA Reform</h1>
+                <p>In January 2020, the Office of the Privacy Commissioner of Canada (OPC) launched a public consultation on proposals for ensuring the appropriate regulation of AI in the Personal Information Protection and Electronic Documents Act (PIPEDA).</p>
+</div>
+
+
     <div id="wrapper">
 
             <section>
 
             <article>
+                <p><small><a href="https://www.pexels.com/photo/robot-pointing-on-a-wall-8386440/">Image credit: Tara Winstead via Pexels</a> </small></p>
 
-                <h1>A Regulatory Framework for AI: Recommendations for PIPEDA Reform</h1>
 
                 <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                    "In our view, an appropriate law for AI would:
                 </p>
+                <ul>
+                <li>
+                        Allow personal information to be used for new purposes towards responsible AI innovation and for societal benefits;</li>
+                        <li>Authorize these uses within a rights based framework that would entrench privacy as a human right and a necessary element for the exercise of other fundamental rights;</li>
+                        <li>Create provisions specific to automated decision-making to ensure transparency, accuracy and fairness;</li> and
+                        <li>Require businesses to demonstrate accountability to the regulator upon request, ultimately through proactive inspections and other enforcement measures through which the regulator would ensure compliance with the law."</li>
+                </ul>
+                                <p><small><a href="https://www.priv.gc.ca/en/about-the-opc/what-we-do/consultations/completed-consultations/consultation-ai/reg-fw_202011/">Source: Office of the Privacy Commissioner of Canada</a></small></p>
                 </article>
                 </section>
                 </div>
@@ -101,7 +166,7 @@ body {
 <footer>
 <div class="credits">
                     <p>
-                      <a href="sources.html">Sources</a>
+                      <a href="credits.html">Credits</a>
                     </p>
                 </div>
 

@@ -4,30 +4,43 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Timeline</title>
-
+ <link rel="icon" type="image/x-icon" href="assets/paper.png">
     <link rel="Stylesheet" href="nav.css">
     <style>
   
 #wrapper {
-    margin: 10px;
-    margin-top: 100px;
+    margin-left: 100px;
+      margin-right: 100px;
+    margin-top: 20px;
+    padding-bottom: 60px;
+    line-height: 1.5;
+
 }
 
 body {
+      height: 100%;
         margin: 0px;
+        font-family: fantasy;
 }
 
 .navbtn7 {
     background-color: rgb(47, 3, 32);
 }
 /* https://www.w3schools.com/howto/tryit.asp?filename=tryhow_css_hero_image */
-.hero-image {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("assets/pexels-izafi-39534908.jpg");
-  height: 50%;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
+.headertop {
+  height: 450px;
+  width: 100%;
   position: relative;
+  top: 0px;
+  left: 0;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(assets/pexels-marco-288924445-13153479.jpg);
+  background-position: center;
+    background-size: cover;
+     background-repeat: no-repeat;
+  overflow-x: hidden;
+  padding-top: 65px;
+  z-index: -1;
+  display: block;
 }
 
 .hero-text {
@@ -35,8 +48,9 @@ body {
   position: absolute;
   top: 50%;
   left: 50%;
-  transform: translate(-50%, -50%);
-  color: white;
+  font-size: 1.3rem;
+  transform: translate(-50%, -100%);
+  color: rgb(255, 255, 255);
 }
 
 .navbtn9 {
@@ -48,6 +62,16 @@ body {
     color: rgb(255, 255, 255);
     background-color: rgb(35, 2, 43);
     box-shadow: 0px 0px 10px 5px rgba(35, 2, 43, 0.638);
+}
+
+a {
+    text-decoration: none;
+    color: rgb(102, 102, 102);
+}
+
+hr {
+    border-color:rgb(218, 218, 218);
+
 }
     </style>
 
@@ -100,31 +124,38 @@ body {
 
     </nav>
 
-    <div id="wrapper">
-<div class="hero-image">
-  <div class="hero-text">
-    <h1 style="font-size:50px">I am John Doe</h1>
-    <p>And I'm a Photographer</p>
-  </div>
+<div class="headertop">
+
 </div>
             <section>
-
+    <div id="wrapper">
             <article>
-
+    <div class="hero-text">
+    
                 <h1>General Data Protection Regulation </h1>
-
+    </div>
+               <p><small><a href="https://www.pexels.com/photo/european-commission-flags-on-poles-13153479/">Image credit: Marco via Pexels</a> </small></p>
                 <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                "As technology progressed and the Internet was invented, the EU recognized the need for modern protections. So in 1995 it passed the European Data Protection Directive, establishing minimum data privacy and security standards, upon which each member state based its own implementing law. But already the Internet was morphing into the data Hoover it is today. In 1994, the first banner ad appeared online. In 2000, a majority of financial institutions offered online banking. In 2006, Facebook opened to the public. In 2011, a Google user sued the company for scanning her emails. Two months after that, Europe’s data protection authority declared the EU needed “a comprehensive approach on personal data protection” and work began to update the 1995 directive."
                 </p>
+                <p>"First, if you process the personal data of EU citizens or residents, or you offer goods or services to such people, then the GDPR applies to you even if you’re not in the EU."</p>
+
+                <p>"Second, the fines for violating the GDPR are very high. There are two tiers of penalties, which max out at €20 million or 4% of global revenue (whichever is higher), plus data subjects have the right to seek compensation for damages."</p>
+
+                <hr>
+                <p><small><a href="https://gdpr.eu/what-is-gdpr/">Source: GDPR.eu</a></small></p>
                 </article>
                 </section>
                 </div>
 
+            
+            </div>
+</div>
 <section>
 <footer>
 <div class="credits">
                     <p>
-                     <a href="sources.html">Sources</a>
+                     <a href="credits.html">Credits</a>
                     </p>
                 </div>
 

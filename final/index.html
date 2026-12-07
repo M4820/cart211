@@ -4,18 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Timeline</title>
-
+ <link rel="icon" type="image/x-icon" href="assets/paper.png">
     <link rel="Stylesheet" href="nav.css">
     <style>
   
 #wrapper {
-    width: 50%;
+    width: 60%;
     /* Make the content container 90% of the page width. */
 
     margin: 0 auto;
     /* Center the container horizontally. */
 
-    margin-top: 200px;
+    margin-top: 280px;
+padding-bottom: 50px;
+
 }
 
 h1{
@@ -80,6 +82,40 @@ top:-50px;
 .fadeInUp {
     animation: fadeInUp 1s ease-out forwards;
 }
+
+.button {
+background: #f04161;
+  border: none;
+  color: white;
+  width: 50px;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+   justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  margin: 4px;
+  cursor: pointer;
+    border-radius: 40px;
+      transition-duration: 0.2s;
+
+            transition-duration: 0.2s;
+      box-shadow: 0px 0px 5px 2px rgb(196, 81, 118);
+
+}
+
+.button:hover {
+    color: rgb(255, 255, 255);
+    background-color: rgb(172, 50, 89);
+   box-shadow: 0px 0px 10px 5px rgba(251, 108, 153, 0.61);
+}
+
+a
+{
+    text-decoration: none;
+}
+
     </style>
 
 </head>
@@ -135,13 +171,14 @@ top:-50px;
 
             <section>
 
-            <article class="demo-text fadeInUp">
+            <article class="demo-text fadeInUp" >
 
                 <h1>Internet Privacy Timeline</h1>
 
-                <p>
+                <p style="text-align: center; padding-bottom: 50px;">
                This website contains events pertaining to the development of Internet privacy throughout the years.
                 </p>
+                <a href="page1.html" class="button"  style="  display: block; margin: auto;">Start</a>
                 </article>
                 </section>
                 </div>
@@ -151,7 +188,7 @@ top:-50px;
 <footer style="animation: smooth-appear 1.2s ease forwards;">
 <div class="credits">
                     <p>
-                        <a href="sources.html">Sources</a>
+                        <a href="credits.html">Credits</a>
                     </p>
                 </div>
 

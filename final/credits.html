@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Timeline</title>
-
+ <link rel="icon" type="image/x-icon" href="assets/paper.png">
     <link rel="Stylesheet" href="nav.css">
     <style>
   
@@ -15,7 +15,7 @@
     margin: 0 auto;
     /* Center the container horizontally. */
 
-    margin-top: 200px;
+    margin-top: 125px;
 }
 
 h1{
@@ -28,6 +28,7 @@ body {
     background-color: rgb(255, 255, 255);
     margin: 0px;
     color: rgb(0, 0, 0);
+    line-height: 2;
 }
 
 .navbtn9 {
@@ -39,6 +40,21 @@ body {
     color: rgb(255, 255, 255);
     background-color: rgb(35, 2, 43);
     box-shadow: 0px 0px 10px 5px rgba(35, 2, 43, 0.638);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fadeInUp {
+    animation: fadeInUp 0.5s ease-out forwards;
 }
     </style>
 
@@ -93,27 +109,26 @@ body {
 
     <div id="wrapper">
 
-            <section>
+            <section class="demo-text fadeInUp">
 
             <article>
 
-                <h1>Sources & Credits</h1>
-                <ul style="text-align: left;">
-                <li>Page 1: <a href="https://bja.ojp.gov/program/it/privacy-civil-liberties/authorities/statutes/1285">Electronic Communications Privacy Act of 1986 (ECPA)</a> </li>
-                <li>Page 2: <a href="https://www.historyofinformation.com/detail.php?id=2102">Louis Montulli II Invents the HTTP Cookie</a>  </li>
-                <li>Page 3: <a href="https://epic.org/eu-data-protection-directive/">EU Data Protection Directive</a> </li>             
-                </ul>  
-                <hr>
+                <h1>Credits</h1>
+
                 <ul style="text-align: left;">
                 <li>Inspiration taken from <a href="https://www.webdesignmuseum.org/gallery">Web Design Gallery</a></li>
+                <li>Favicon created by <a href="https://www.flaticon.com/free-icons/paper" title="paper icons"> Magnific - Flaticon</a></li>
                 <li>Cookie Pop-up & Privacy Policy notice base code by <a href="https://codepen.io/iMuhammadAli/pen/vYxYWQG">Muhammmad Ali (CodePen)</a> 
                 </li>
-                <li>CSS Keyframe animation by <a href="https://stackoverflow.com/a/74165293">Youssuf Amar (Stack Overflow)</a></li>
+                <li>How to Style Round Buttons using CSS by <a href="https://www.geeksforgeeks.org/css/how-to-style-round-buttons-using-css/">GeeksforGeeks</a></li>
+                <li>CSS smooth-appear animation by <a href="https://stackoverflow.com/a/74165293">Youssuf Amar (Stack Overflow)</a></li>
                 <li>Scan line effect by <a href="https://aleclownes.com/2017/02/01/crt-display.html">Alec Lownes</a></li>
                 <li>CSS FadeIn Up from <a href="https://www.html-code-generator.com/css/animations/fade#fade-in-up">html-code-generator.com</a></li>
                 <li>CSS Sidebar layout by <a href="https://stackoverflow.com/a/74836096">hamid-davodi (Stack Overflow)</a></li>
-                <li>Captcha base code by <a href="https://clashnewbme.itch.io/custom-html-captcha-kit">Clashnewbme</a></li>
-                <li>Squiggly text effect from <a href="https://scripteds.neocities.org/text-draft">scripteds.neocities.org</a></li>
+                <li>CAPTCHA base code by <a href="https://clashnewbme.itch.io/custom-html-captcha-kit">Clashnewbme</a></li>
+                <li>Shaky text effect and mark from <a href="https://scripteds.neocities.org/text-draft">scripteds.neocities.org</a></li>
+                <li><a href="https://www.w3schools.com/">W3Schools</a></li>
+                <li><a href="https://developer.mozilla.org/en-US/">MDN Web Docs</a></li>
             </ul>  
                 </article>
                 </section>
@@ -123,7 +138,7 @@ body {
 <footer>
 <div class="credits">
                     <p>
-                      <a href="sources.html">Sources</a>
+                      <a href="credits.html">Credits</a>
                     </p>
                 </div>
 
