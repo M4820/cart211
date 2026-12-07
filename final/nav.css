@@ -2,6 +2,7 @@
 html, body {
 
     overflow-x: hidden;
+
 }
 
 nav{
@@ -73,4 +74,12 @@ footer a {
 footer a:hover {
   text-decoration: none;
   color: rgb(254, 51, 159);
+}
+
+
+@media (min-width: 2240px) {
+  #wrapper {
+
+    zoom:1.4;
+  }
 }
