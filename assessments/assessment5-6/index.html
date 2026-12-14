@@ -72,7 +72,22 @@
         rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     >
+<style>
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
 
+.fadeInUp {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+</style>
 </head>
 
 <body>
@@ -134,7 +149,7 @@
         <section>
 
             <!-- ARTICLE: contains a related piece of written and visual content. -->
-            <article>
+            <article class="fadeInUp">
 
                 <!-- H1 is the main heading of the page. -->
                 <!-- A page generally uses one main H1 heading. -->
@@ -339,7 +354,7 @@
                 <!-- Credits identify the course project and source material. -->
                 <div class="credits">
                     <p>
-                        © your name, cart 211, fall 2025, assessment 5,
+                        © Mona Belfedhal, cart 211, fall 2026, assessment 5,
                         credits: humansofnyarchive.com
                     </p>
                 </div>
