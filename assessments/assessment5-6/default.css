@@ -20,6 +20,8 @@ body {
     margin: 0;
     /* Remove the browser's default outer page margins. */
 
+
+
 }
 
 
@@ -127,9 +129,7 @@ body {
 .menu1 {
     display: flex;
     /* Arrange menu items in a row. */
-
-    background: white;
-    /* Give the menu a white background. */
+color:white;
 
     justify-content: space-around;
     /* Distribute space around the menu items. */
@@ -141,6 +141,7 @@ body {
 .menu1 a {
     display: block;
     /* Make each link a block-level element. */
+    color:white;
 }
 
 /* Hide the hamburger menu by default on desktop. */
@@ -185,11 +186,12 @@ body {
    ===================================================== */
 
 #wrapper {
-    width: 90%;
+    width: 100%;
     /* Make the content container 90% of the page width. */
 
     margin: 0 auto;
     /* Center the container horizontally. */
+    
 }
 
 h1 {
@@ -201,6 +203,14 @@ h1 {
 
     margin-bottom: 1em;
     /* Add space below the heading. */
+}
+
+header {
+    background-color: black;
+
+    padding: 1.5em;
+padding-top: 1em;
+
 }
 
 header h2 {
