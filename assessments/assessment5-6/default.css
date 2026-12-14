@@ -1096,7 +1096,11 @@ $ = End (ends with)
         line-height: 1.5em;
         /* Add comfortable spacing between lines. */
     }
+.intro {
 
+    
+    padding:0;
+}
 
     /* =================================================
        21. MOBILE BOOK GRID
