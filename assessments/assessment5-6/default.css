@@ -195,7 +195,7 @@ color:white;
 }
 
 h1 {
-    text-align: left;
+    text-align: center;
     /* Align the main heading to the left. */
 
     font-size: 4em;
@@ -208,8 +208,8 @@ h1 {
 header {
     background-color: black;
 
-    padding: 1.5em;
-padding-top: 1em;
+    padding: 1em;
+
 
 }
 
@@ -231,15 +231,16 @@ header h2 {
 }
 
 .stories_title {
-    text-align: right;
+    text-align: center;
     /* Align the stories title to the right. */
 
     font-size: 3em;
     /* Make the title three times the base font size. */
+
 }
 
 .intro {
-    font-size: 2em;
+    font-size: 1.3em;
     /* Make the introduction text larger. */
 
     margin-bottom: 1em;
@@ -247,6 +248,9 @@ header h2 {
 
     text-align: justify;
     /* Align paragraph text along both edges. */
+
+    padding-left: 4em;
+       padding-right: 4em;
 }
 
 header h3 {
@@ -285,7 +289,7 @@ nav {
     font-size: 2em;
     /* Enlarge the navigation text. */
 
-    margin-top: 50px;
+    margin-top: 0px;
     /* Add space above the navigation bar. */
 }
 
@@ -371,11 +375,12 @@ footer {
     font-weight: lighter;
     /* Request a lighter font weight. */
 
-    text-align: right;
+    text-align: center;
     /* Align footer content to the right. */
 
     font-style: italic;
     /* Display footer text in italics. */
+    color: rgb(63, 63, 63);
 }
 
 footer a {
@@ -730,6 +735,7 @@ transition: transform 0.3s ease,
 
     width: 100%;
     /* Allow the credits to fill the available width. */
+
 }
 
 
@@ -958,13 +964,11 @@ transition: transform 0.3s ease,
        ================================================= */
 
     #wrapper {
-        margin-top: 500px;
-        /* This value is overridden by margin: 0 auto below. */
 
         position: relative;
         /* Establish a positioning reference. */
 
-        width: 90%;
+        width: 80%;
         /* Use 90% of the available width. */
 
         margin: 0 auto;
@@ -980,7 +984,8 @@ transition: transform 0.3s ease,
 
         font-size: 12px;
         /* Increase footer text to 12px. */
-    }
+
+}
 
 
 /* =================================================
