@@ -391,6 +391,8 @@ footer a {
 
     padding: 0;
     /* Remove inner spacing. */
+
+
 }
 
 /* Right column containing the story text. */
@@ -458,6 +460,7 @@ footer a {
 
     display: block;
     /* Remove the extra baseline space below inline images. */
+
 }
 
 
